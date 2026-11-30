@@ -1,2 +1,2 @@
 def greet(name: str) -> str:
-    return f"Hi, {name.strip()}!"
+    return f"Hi there, {name.strip()}!"
